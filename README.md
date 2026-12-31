@@ -101,5 +101,5 @@ Displays daily sales performance across the days of the week. It helps identify 
 6. Data-Driven Decision-Making: Converts raw transactional data into meaningful visual insights that can support inventory
    planning, marketing strategies, and business decisions.<br>
 
-### Screenshots
-![Dashboard Preview]()
+### Screenshot
+![Dashboard Preview](https://github.com/Garima-Rawat-tech/Mobile_Sales_Analysis_Dashboard/blob/main/Screenshot%20of%20the%20Dashboard.png)
