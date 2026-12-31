@@ -1,14 +1,15 @@
-# Mobile_Sales_Analysis_Dashboard
-### Project Title
-### 📱Mobile Sales Analysis: Interactive Power BI Dashboard 
+# Mobile Sales Analysis: Interactive Power BI Dashboard
+
 An interactive and data-driven Power BI dashboard designed to analyze mobile phone sales performance across different brands, mobile models, cities, payment methods and time periods. The dashboard provides insights into sales trends, customer ratings, transaction patterns, and product performance to support better business decison-making.
 
-### Purpose
+## Purpose
+
 The Mobile Sales Analysis Dashboard is an interactive business intelligence solution developed using Microsoft Power BI to explore and monitor mobile sales performance.
 It provides a comprehensive overview of key sales metrics, including total sales, total quantity sold, number of transactions, and average sales value. Through interactive filters and visualizations, users can examine sales patterns across different brands, mobile models, cities, payment methods, months, and days of the week.
 The primary purpose of this dashboard is to transform raw sales data into meaningful insights that help businesses understand sales performance, identify customer preferences, and make informed decisions.
 
-### Tech Stack
+## Tech Stack
+
 The dashboard was built using the following tools and technologies:<br>
 - 📊 Power BI Desktop – Main platform used to create the interactive dashboard and data visualizations.<br>
 - 📂 Power Query – Used for data cleaning, transformation, and preparation.<br>
@@ -16,7 +17,7 @@ The dashboard was built using the following tools and technologies:<br>
 - 📈 Data Visualization – Used different charts, cards, maps, slicers, and tables to represent sales insights.<br>
 - 📁 File Formats – .pbix for the Power BI project and .png for dashboard screenshots.<br>
 
-### Data Source
+## Data Source
 
 The project uses a mobile sales dataset containing transactional information about mobile phone purchases across different brands, models, cities, payment methods, and time periods.<br>
 The dataset includes information related to:<br>
@@ -29,11 +30,14 @@ The dataset includes information related to:<br>
 - Monthly and daily sales patterns.<br>
 The dataset was used to analyze sales performance and identify patterns across different dimensions of the mobile phone market.
 
-### Features / Highlights
-#### Business Problem
+## Features / Highlights
+
+### Business Problem
+
 Mobile phone businesses generate large amounts of sales data across different brands, models, locations, and payment methods. However, analyzing this information manually makes it difficult to identify sales trends, understand customer preferences, and evaluate product performance.Businesses need an effective way to monitor their sales performance and understand which products, locations, and payment methods contribute to overall revenue.
 
-#### Goal of the Dashboard
+### Goal of the Dashboard
+
 The main objective of this dashboard is to provide an interactive platform that:<br>
 - Tracks overall mobile sales performance.<br>
 - Compares sales across different mobile brands and models.<br>
@@ -42,8 +46,9 @@ The main objective of this dashboard is to provide an interactive platform that:
 - Examines transaction distribution across payment methods.<br>
 - Provides city-wise sales insights.<br>
 - Enables users to explore data through interactive filters.<br>
-  
-#### Walkthrough of Key Visuals
+
+### Walkthrough of Key Visuals
+
 1. Key Performance Indicators (Top Section)<br>
 Four KPI cards provide an overview of the overall sales performance:<br>
  - Total Sales: 769M<br>
@@ -91,7 +96,8 @@ Highlights the sales contribution of different mobile models, making it easier t
 9. Total Sales by Day Name (Area / Line Chart)<br>
 Displays daily sales performance across the days of the week. It helps identify which days contribute more to overall sales and understand weekly sales patterns.<br>
 
-#### Business Impact & Insights 
+### Business Impact & Insights
+
 1. Sales Performance Monitoring: Enables businesses to monitor important sales KPIs and evaluate overall performance.<br>
 2. Product Performance Analysis: Helps identify mobile brands and models generating higher sales.<br>
 3. Customer Preference Analysis: Provides insights into customer ratings and preferred payment methods.<br>
@@ -101,5 +107,6 @@ Displays daily sales performance across the days of the week. It helps identify 
 6. Data-Driven Decision-Making: Converts raw transactional data into meaningful visual insights that can support inventory
    planning, marketing strategies, and business decisions.<br>
 
-### Screenshot
+## Screenshot
+
 ![Dashboard Preview](https://github.com/Garima-Rawat-tech/Mobile_Sales_Analysis_Dashboard/blob/main/Screenshot%20of%20the%20Dashboard.png)
